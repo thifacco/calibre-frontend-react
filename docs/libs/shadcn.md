@@ -8,7 +8,7 @@ CLI do shadcn/ui. Ele **não é uma biblioteca de componentes importada em tempo
 ## Onde o projeto usa
 
 - **`components.json`**: configuração da CLI.
-- **`components/ui/`**: `button`, `input`, `label`, `sheet`, `skeleton`, `sonner`, `textarea`. **Gerados pela CLI, não se editam à mão** (regra do `CLAUDE.md`).
+- **`components/ui/`**: `button`, `input`, `label`, `sheet`, `skeleton`, `textarea`. **Gerados pela CLI, não se editam à mão** (regra do `CLAUDE.md`).
 - **`app/globals.css`**: `@import "shadcn/tailwind.css";` é a única parte do pacote consumida em runtime, como CSS base.
 - **`lib/utils.ts`**: o helper `cn`, criado pelo `init`.
 
