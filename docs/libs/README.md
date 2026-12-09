@@ -16,8 +16,6 @@ Inventário das dependências do `calibre-frontend-react`, com a documentação 
 | `react` / `react-dom` | 19.2.8 | Componentes e hooks; `ApiContext` da sessão | [react.md](react.md) |
 | `radix-ui` | 1.6.7 | Primitivos acessíveis por trás do shadcn (`Dialog`, `Label`, `Slot`) | [radix-ui.md](radix-ui.md) |
 | `lucide-react` | 1.32.0 | Ícones | [lucide-react.md](lucide-react.md) |
-| `sonner` | 2.0.8 | Toasts. **Instalado, mas sem uso hoje** | [sonner.md](sonner.md) |
-| `next-themes` | 0.4.6 | Tema, só como dependência do `sonner.tsx`. **Sem uso hoje** | [next-themes.md](next-themes.md) |
 | `class-variance-authority` | 0.7.1 | Variantes do `Button` | [class-variance-authority.md](class-variance-authority.md) |
 | `clsx` | 2.1.1 | Composição condicional de classes (`cn`) | [clsx.md](clsx.md) |
 | `tailwind-merge` | 3.6.0 | Resolve conflito de classes Tailwind (`cn`) | [tailwind-merge.md](tailwind-merge.md) |
@@ -34,6 +32,6 @@ Inventário das dependências do `calibre-frontend-react`, com a documentação 
 
 ## Achados do levantamento
 
-- **`sonner` e `next-themes` estão instalados, mas nada os usa.** O `components/ui/sonner.tsx` foi gerado pelo shadcn, mas nenhum arquivo monta `<Toaster />` nem chama `toast()`. O `useTheme()` que ele usa também não tem `ThemeProvider` acima. Ou o projeto passa a usar toasts, ou dá para remover os dois pacotes e o arquivo.
+- **`sonner` e `next-themes` foram removidos.** Estavam instalados sem uso: o `components/ui/sonner.tsx` gerado pelo shadcn não era montado em lugar nenhum. Saíram os dois pacotes e o arquivo. Se um dia o projeto precisar de toasts, `npx shadcn@latest add sonner` traz tudo de volta.
 - **O Context7 não tinha a versão exata indexada** de `react` 19.2.8, `tailwindcss` 4.3.3, `typescript` 5.9.3, `lucide-react` 1.32.0 e `eslint` 9.39.5. Nesses casos veio a documentação atual ou a da versão mais próxima, como cada arquivo indica.
 - Os pacotes `@types/*` não têm documentação própria no Context7: são só declarações de tipo. Ficaram descritos dentro de [typescript.md](typescript.md).

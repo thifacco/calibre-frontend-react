@@ -15,7 +15,6 @@ Biblioteca de ícones SVG como componentes React. É a `iconLibrary` configurada
 | `SearchIcon` | `domain/feed/components/FeedSearch.tsx` | Campo de busca |
 | `MenuIcon`, `XIcon`, `LogOutIcon` | `domain/shared/components/MainNavSheet.tsx` | Menu e saída |
 | `XIcon` | `components/ui/sheet.tsx` | Fechar o `Sheet` |
-| `CircleCheckIcon`, `InfoIcon`, `TriangleAlertIcon`, `OctagonXIcon`, `Loader2Icon` | `components/ui/sonner.tsx` | Ícones de toast (o arquivo não é usado hoje) |
 
 O projeto usa a forma com sufixo `Icon` (`HeartIcon`), que é um alias equivalente a `Heart`.
 
